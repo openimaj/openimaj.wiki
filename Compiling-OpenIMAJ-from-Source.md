@@ -4,7 +4,6 @@ The OpenIMAJ framework was written with varying levels of interest and developme
 
 The source for the project is available from our sourceforge svn repository. If you already have subversion installed you can download the source using this command.
 
-	:::bash
 	> git clone https://github.com/openimaj/openimaj.git
 
 The rest of these instructions concern themselves with building the project using a project management tool called [Maven](http://maven.apache.org). If you want to use the code without Maven, (read as: "you like doing things by hand") you can! All the code is in the subversion repository and the dependencies of each sub project (both on other sub-projects and external jars) are outlined in the subproject's pom.xml file. There are some generated source files which must be generated using a maven compile script. To install java, maven, build OpenIMAJ using maven and import OpenIMAJ to an eclipse development environment, please follow the rest of these instructions.
@@ -23,7 +22,6 @@ To install the latest version of the Java JDK please follow [the instructions fo
 
 Once this is complete you should be able to do:
 	
-	:::bash
 	> java -version
 	> javac -version
 
@@ -44,7 +42,6 @@ To install maven on please follow your [development environment's instructions h
 
 Once maven is properly installed, you should be able to do:
 
-	:::bash
 	> mvn -version
 
 and get something along the lines of:
@@ -67,7 +64,6 @@ You can install git on any environment by following your [development environmen
 
 At this point you should be able to do:
 
-	:::bash
 	> git --version
 
 and get something along the lines of:
@@ -92,7 +88,6 @@ Downloading and Installing
 
 To clone a version of the OpenIMAJ codebase you can use the command:
 
-	:::bash
 	> git clone https://github.com/openimaj/openimaj.git
 
 By doing this a new directory will be created called openimaj. This directory is the root of the openimaj project. Inside this directory there are several sub directories containing the modules and sub-modules of the OpenIMAJ project. The dependencies can be explored by reading the pom.xml files in each directory. 
@@ -101,17 +96,14 @@ By doing this a new directory will be created called openimaj. This directory is
 
 To compile, test and install OpenIMAJ, navigate to the root of the project:
 
-	:::bash
 	> cd openimaj
 
  and run the maven command:
 
-	:::bash
 	> mvn install
 
 The same command can be run within the directories of individual subprojects for finer grain project compilation. From the root of the project, this may take some time, especially on the first run as this process will systematically download each dependency of each project and also run all the tests for each project. To install the projects and download all necessary jar files without running tests use:
 
-	:::bash
 	mvn install -Dmaven.test.skip=true
 
 
